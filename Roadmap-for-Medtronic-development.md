@@ -1,0 +1,15 @@
+This are Roadmap Milestones we aim for:
+
+**Milestone 1** - Get this app working with Andy's test pump (as soon as I get my RileyLink) and with our testing part in app - 10.6.2018
+
+**Milestone 2** - Finish split of RileyLink code - 15.7.2018
+
+**Milestone 3** - Add some of basic commands without dependence on current task structure (currently there is a lot of tasks passed left and right, but for use in AAPS that is totally unrealistic to work, so we need to use Tasks/IPC Messages only for initialisation part and create State machine, so that reconnecting and command execution is done directly (synchronously) - 15.7.2018
+
+**Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018
+
+**Milestone 5** - Integrate all commands into AAPS - 15.9.2018
+
+**Milestone 6** - Start working on history retrieval, when AAPS plugin starts and after communication with pump is reestablished. Look at Combo code as a sample. - 15.10.2018
+
+**Milestone 7** - Finalise plugin and add it into main repository dev branch (maybe wing engineering mode enabled) - 15.11.2018
