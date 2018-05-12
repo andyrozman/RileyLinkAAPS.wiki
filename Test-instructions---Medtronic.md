@@ -2,8 +2,8 @@ Nothing so far, when app is working, people can do tests with this app, real tes
 
 When there is something to test it will be added here. After we have done Milestone 1 (10.6.2018), we can start with testing with this App. I will add test tasks here then.
 
-** Requirement for testing
-- RileyLink device with correct firmware (for 900 Mhz)
+## Requirement for testing
+- RileyLink device with correct firmware (for 900 Mhz) - This is default shipped firmware, so it should work Out-Of-The-Box
 - Compatible pump:
     - 512/712
     - 515/715
@@ -13,8 +13,10 @@ When there is something to test it will be added here. After we have done Milest
     - 554/754 CA (firmware 2.7A or lower)
 
 
-** How to prepare your pump and software
-Not important at the moment, since AAPS Medtronic implemention is just Virtual Pump.
-
+## How to prepare your pump and software
+**Not important at the moment, since AAPS Medtronic implemention at this moment is just Virtual Pump.**
+- Set Max Basal on your Pump to your "max basal entry in your STD profile" * 4 (if you want to have 400% TBR as max). This number must be under 35 (as you can see in pump). Set the same number in Medtronic configuration.
+- Set Max Bolus from your Pump to Medtronic configuration (max is 25).
+- Set profile to STD. This will be the only profile we will use.
 
 
