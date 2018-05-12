@@ -1,0 +1,2 @@
+### Install AAPS and use as Open Loop
+Build from [andyrozman/AndroidAPS](https://github.com/andyrozman/AndroidAPS), branch riley_link_medtronic. You can configure everything and use it as Medtronic (Virtual) Pump. 
