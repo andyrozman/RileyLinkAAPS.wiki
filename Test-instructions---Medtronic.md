@@ -18,5 +18,10 @@ When there is something to test it will be added here. After we have done Milest
 - Set Max Basal on your Pump to your "max basal entry in your STD profile" * 4 (if you want to have 400% TBR as max). This number must be under 35 (as you can see in pump). Set the same number in Medtronic configuration.
 - Set Max Bolus from your Pump to Medtronic configuration (max is 25).
 - Set profile to STD. This will be the only profile we will use.
+- Set TBR type to Absolute (not Percent)
+
+
+## Important note
+- You must not use CGMS with pump you use for AAPS
 
 
