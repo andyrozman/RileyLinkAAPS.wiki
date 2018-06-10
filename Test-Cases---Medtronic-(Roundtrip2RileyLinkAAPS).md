@@ -12,19 +12,19 @@ How to prepare:
 
 ## List of commands
 
-|      Command     | 512 | 515 | 522 | 523 | 553 | 554  |
-|------------------|-----|-----|-----|-----|------|-----|
-| Set Bolus        |     |     |     |     |      |     |
-| Set TBR          |     |     |     |     |      |     |
-| Cancel TBR       |     |     |     |     |      |     |
-| Get Model        |     |     |     |     |      |     |
-| Get Basal Profile  |     |     |     |     |      |     |
-| Get Time         |     |     |     |     |      |     |
-| Get Remaining insulin |     |     |     |     |      |     |
-| Get TBR          |     |     |     |     |      |     |
-| Get Settings     |     |     |     |     |      |     |
-| Get Power (?)          |     |     |     |     |      |     |
-| Get Bolus (NI)   |     |     |     |     |      |     |
+|      Command     | 512 | 515 | 522 | 523 | 553 | 554  | 715  |
+|------------------|-----|-----|-----|-----|------|-----|-----|
+| Set Bolus        |     |     |     |     |      |     |  OK |
+| Set TBR          |     |     |     |     |      |     |  OK |
+| Cancel TBR       |     |     |     |     |      |     |     |
+| Get Model        |     |     |     |     |      |     |     |
+| Get Basal Profile  |     |     |     |     |      |     |     |
+| Get Time         |     |     |     |     |      |     |     |
+| Get Remaining insulin |     |     |     |     |      |     |     |
+| Get TBR          |     |     |     |     |      |     |     |
+| Get Settings     |     |     |     |     |      |     |     |
+| Get Power (?)          |     |     |     |     |      |     |     |
+| Get Bolus (NI)   |     |     |     |     |      |     |     |
 | Set Basal Profile (NI-2)     |     |     |     |     |      |     |
 | Read History (NI)  |     |     |     |     |      |     |
 | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
