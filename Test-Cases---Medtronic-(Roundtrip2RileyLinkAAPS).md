@@ -10,7 +10,29 @@ How to prepare:
 7. Click on last button (Show AAPS Cmd)
 8. On this screen you can test all the commands, after you have tested, just write in the table. As many poeple as can test the better... So Just write name and status of test (Ok, Failed (and why it failed).
 
+## List of commands
+
 |      Command     | 512 | 515 | 522 | 523 | 553 | 554  |
 |------------------|-----|-----|-----|-----|------|-----|
-| Bolus            |     |     |     |     |      |     |
-| TBR              |     |     |     |     |      |     |
+| Set Bolus        |     |     |     |     |      |     |
+| Set TBR          |     |     |     |     |      |     |
+| Cancel TBR       |     |     |     |     |      |     |
+| Get Model        |     |     |     |     |      |     |
+| Get Basal Profile  |     |     |     |     |      |     |
+| Get Time         |     |     |     |     |      |     |
+| Get Remaining insulin |     |     |     |     |      |     |
+| Get TBR          |     |     |     |     |      |     |
+| Get Settings     |     |     |     |     |      |     |
+| Get Power (?)          |     |     |     |     |      |     |
+| Get Bolus (NI)   |     |     |     |     |      |     |
+| Set Basal Profile (NI-2)     |     |     |     |     |      |     |
+| Read History (NI)  |     |     |     |     |      |     |
+| Status Ext. Bolus (NI)  |     |     |     |     |      |     |
+| Status suspended (NI)  |     |     |     |     |      |     |
+| Cancel Bolus (NI-2)  |     |     |     |     |      |     |
+|----------------------|-----|-----|-----|-----|------|-----|
+
+NI-2 - Not implemented (not supported by Pump)
+NI - Not implemented
+NW - Not working
+? - Not fully implemented
