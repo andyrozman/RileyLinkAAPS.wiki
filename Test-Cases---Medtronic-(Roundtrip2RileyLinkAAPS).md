@@ -10,6 +10,7 @@ How to prepare:
 7. Click on last button (Show AAPS Cmd)
 8. On this screen you can test all the commands, after you have tested, just write in the table. As many poeple as can test the better... So Just write name and status of test (Ok, Failed (and why it failed).
 
-| Command | 512 | 515 | 522 | 523 | 553 | 554
----------------------------------------------
-| Bolus | |  | |  |  |
+|      Command     | 512 | 515 | 522 | 523 | 553 | 554  |
+|------------------|-----|-----|-----|-----|------|-----|
+| Bolus            |     |     |     |     |      |     |
+| TBR              |     |     |     |     |      |     |
