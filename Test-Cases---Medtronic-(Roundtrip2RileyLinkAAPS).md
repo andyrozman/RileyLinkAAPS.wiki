@@ -12,25 +12,24 @@ How to prepare:
 
 ## List of commands
 
-|      Command     | 512 | 515 | 522 | 523 | 553 | 554  | 715  |
-|------------------|-----|-----|-----|-----|------|-----|-----|
-| Set Bolus        |     |     |     |     |      |     |  OK |
-| Set TBR          |     |     |     |     |      |     |  OK |
-| Cancel TBR       |     |     |     |     |      |     |     |
-| Get Model        |     |     |     |     |      |     |     |
-| Get Basal Profile  |     |     |     |     |      |     |     |
-| Get Time         |     |     |     |     |      |     |     |
-| Get Remaining insulin |     |     |     |     |      |     |     |
+|      Command     | x12 | x15 | x22 | x23 | x53 | x54  | 
+|------------------|-----|-----|-----|-----|------|-----|
+| Set Bolus        |     |  OK |     |     |      |     |
+| Set TBR          |     |  OK |     |     |      |     |
+| Cancel TBR       |     |     |     |     |      |     |
+| Get Model        |     |     |     |     |      |     |
+| Get Basal Profile  |     |     |     |     |      |     |
+| Get Time         |     |     |     |     |      |     |
+| Get Remaining insulin |     |     |     |     |      |     |
 | Get TBR          |     |     |     |     |      |     |     |
 | Get Settings     |     |     |     |     |      |     |     |
-| Get Power (?)          |     |     |     |     |      |     |     |
+| Get Power (?)          |     |     |     |     |      |     |
 | Get Bolus (NI)   |     |     |     |     |      |     |     |
-| Set Basal Profile (NI-2)     |     |     |     |     |      |     |
+| Set Basal Profile (NI-2)     |     |     |     |     |      |
 | Read History (NI)  |     |     |     |     |      |     |
 | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
 | Status suspended (NI)  |     |     |     |     |      |     |
 | Cancel Bolus (NI-2)  |     |     |     |     |      |     |
-|----------------------|-----|-----|-----|-----|------|-----|
 
 NI-2 - Not implemented (not supported by Pump)
 NI - Not implemented
