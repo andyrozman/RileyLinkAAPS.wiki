@@ -30,7 +30,7 @@ How to prepare:
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
-| Ext. Bolus    | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
+|               | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
 |               | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
 
 NI-2 - Not implemented (not supported by Pump)
