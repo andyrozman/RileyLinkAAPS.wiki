@@ -12,26 +12,33 @@ How to prepare:
 
 ## List of commands
 
-|      Command     | x12 | x15 | x22 | x23 | x53 | x54  | 
-|------------------|-----|-----|-----|-----|------|-----|
-| Set Bolus        |     |  OK |     |     |      |     |
-| Set TBR          |     |  OK |     |     |      |     |
-| Cancel TBR       |     |     |     |     |      |     |
-| Get Model        |     |     |     |     |      |     |
-| Get Basal Profile  |     |     |     |     |      |     |
-| Get Time         |     |     |     |     |      |     |
-| Get Remaining insulin |     |     |     |     |      |     |
-| Get TBR          |     |     |     |     |      |     |     |
-| Get Settings     |     |     |     |     |      |     |     |
-| Get Power (?)          |     |     |     |     |      |     |
-| Get Bolus (NI)   |     |     |     |     |      |     |     |
-| Set Basal Profile (NI-2)     |     |     |     |     |      |
-| Read History (NI)  |     |     |     |     |      |     |
-| Status Ext. Bolus (NI)  |     |     |     |     |      |     |
-| Status suspended (NI)  |     |     |     |     |      |     |
-| Cancel Bolus (NI-2)  |     |     |     |     |      |     |
+| Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
+|---------------|---------------------|-----|-----|-----|-----|------|-----|
+| Bolus         | Set Bolus           |     |  OK |     |     |      |     |
+|               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
+|               | Get Bolus (NI)      |     |     |     |     |      |     |    
+| TBR           | Set TBR             |     |  OK |     |     |      |     |
+|               | Cancel TBR          |     |     |     |     |      |     |
+|               | Get TBR             |     |     |     |     |      |     |     
+| Base/Status   | Get Model           |     |     |     |     |      |     |
+|               | Get Time            |     |     |     |     |      |     |
+|               | Get Settings        |     |     |     |     |      |     |     
+|               | Get Power (?)       |     |     |     |     |      |     |
+|               | Get Remaining insulin |     |     |     |     |      |     |
+|               | Status suspended (NI) |     |     |     |     |      |     |
+| Basal Profile | Get Basal Profile   |     |     |     |     |      |     |
+|               | Set Basal Profile (NI-2)   |     |     |     |     |      |
+| History       | Read History (WIP)  |     |     |     |     |      |     |
+| Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
+| Ext. Bolus    | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
+|               | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
 
 NI-2 - Not implemented (not supported by Pump)
+
 NI - Not implemented
+
 NW - Not working
+
 ? - Not fully implemented
+
+WIP - Work in Progress
