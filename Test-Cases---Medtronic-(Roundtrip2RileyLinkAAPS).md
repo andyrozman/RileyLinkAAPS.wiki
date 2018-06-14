@@ -14,19 +14,19 @@ How to prepare:
 
 | Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
 |---------------|---------------------|-----|-----|-----|-----|------|-----|
-| Bolus         | Set Bolus           |     |  OK |     |     |      |     |
+| Bolus         | Set Bolus           |     |  OK |  OK |     |      |     |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |     |     |      |     |
-|               | Cancel TBR          |     |     |     |     |      |     |
-|               | Get TBR             |     |     |     |     |      |     |     
-| Base/Status   | Get Model           |     |     |     |     |      |     |
-|               | Get Time            |     |     |     |     |      |     |
-|               | Get Settings        |     |     |     |     |      |     |     
+| TBR           | Set TBR             |     |  OK |  OK |     |      |     |
+|               | Cancel TBR          |     |     |  OK |     |      |     |
+|               | Get TBR             |     |     |  OK |     |      |     |     
+| Base/Status   | Get Model           |     |     |  OK |     |      |     |
+|               | Get Time            |     |     |  OK |     |      |     |
+|               | Get Settings        |     |     |  OK |     |      |     |     
 |               | Get Power (?)       |     |     |     |     |      |     |
-|               | Get Remaining insulin |     |     |     |     |      |     |
+|               | Get Remaining insulin |     |     |  OK |     |      |     |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |     |     |      |     |
+| Basal Profile | Get Basal Profile   |     |     |  OK |     |      |     |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
