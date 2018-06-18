@@ -4,9 +4,9 @@ This are Roadmap Milestones we aim for:
 
 **Milestone 2** - Finish split of RileyLink code - 15.7.2018 (**DONE** - 4.6.2018)
 
-**Milestone 3** - Add some of basic commands without dependence on current task structure (currently there is a lot of tasks passed left and right, but for use in AAPS that is totally unrealistic to work, so we need to use Tasks/IPC Messages only for initialisation part and create State machine, so that reconnecting and command execution is done directly (synchronously). Make RL communication more stable. - 15.7.2018
+**Milestone 3** - Add some of basic commands without dependence on current task structure (currently there is a lot of tasks passed left and right, but for use in AAPS that is totally unrealistic to work, so we need to use Tasks/IPC Messages only for initialisation part and create State machine, so that reconnecting and command execution is done directly (synchronously). Make RL communication more stable. - 15.7.2018 (**DONE** - 16.6.2018)
 
-**Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018
+**Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018 (**DONE** - 16.6.2018)
 
 **Milestone 5** - Integrate all commands into AAPS - 15.9.2018
 
