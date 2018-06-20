@@ -32,6 +32,7 @@ How to prepare:
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
 |               | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
 |               | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
+| Configuration | Read Config         |     |     |  OK |     |      |     |
 
 NI-2 - Not implemented (not supported by Pump)
 
