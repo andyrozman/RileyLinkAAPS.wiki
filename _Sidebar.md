@@ -1,5 +1,6 @@
 Getting Started:
 * [[Home]]
+* [[App Structure and How does it work]]
 
 Medtronic
 * [[Roadmap for Medtronic development]]
