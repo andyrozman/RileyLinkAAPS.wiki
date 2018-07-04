@@ -17,8 +17,8 @@ How to prepare:
 | Bolus         | Set Bolus           |     |  OK |  OK |     |      |     |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |  OK |     |      |     |
-|               | Cancel TBR          |     |     |  OK |     |      |     |
+| TBR           | Set TBR             |     |  OK |  OK |  OK |      |     |
+|               | Cancel TBR          |     |     |  OK |  OK |      |     |
 |               | Get TBR             |     |     |  OK |     |      |     |     
 | Base/Status   | Get Model           |     |     |  OK |     |      |     |
 |               | Get Time            |     |     |  OK |     |      |     |
