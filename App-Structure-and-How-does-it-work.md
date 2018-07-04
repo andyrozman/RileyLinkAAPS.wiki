@@ -1,3 +1,6 @@
+# THIS PAGE IS NOT COMPLETE YET, SO PLEASE DON'T START WORKING IN ITS INFORMATION
+
+
 ## About
 RileyLinkAAPS is small application intended only for testing of commands. It has implemented RileyLink framework, and in branch dev_medtronic, there is almost complete Medtronic implementation. In branch dev_omnipod, there are just base files needed for application to be able run, but there is no Omnipod implementation at this time.
 
