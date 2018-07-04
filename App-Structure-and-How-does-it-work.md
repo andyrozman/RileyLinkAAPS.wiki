@@ -14,4 +14,7 @@ In UI there is one class that is important. Its called _**ShowAAPS2Activity.java
 RileyLink service implementation for each of target devices is done in file extended from _**RileyLinkService**_. So we have one for Medtronic (RileyLinkMedtronicService) and one for Omnipod (RileyLinkOmnipodService). Both classes are implemented and "probably" won't require any changes. This files start RileyLink Service, initialize it and prepare it for communication. 
 
 ## CommunicationManager
-This is the class where all the magic happens. So this is where we will put the methods that will be called from UI. Everything that needs to be "visible" to UI needs to be here.
+This is the class where all the magic happens. So this is where we will put the methods that will be called from UI. Everything that needs to be "visible" to UI needs to be here. As you can see in OmnipodCommunicationManager, there is one method that communicated with RL called 
+_protected PodMessage sendAndListen(RLMessage msg, int timeout_ms)_ all other methods actually talk through this method. For this to work PodMessage will need to be correctly implemented, together with OmnipodCommandType. 
+
+In Medtronic there is similar structure, so we have class MedtronicCommunicationManager, and method 
