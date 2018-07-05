@@ -23,16 +23,16 @@ How to prepare:
 | Base/Status   | Get Model           |     |     |  OK |     |      | OK  |
 |               | Get Time            |     |     |  OK |     |      | OK  |
 |               | Get Settings        |     |     |  OK |     |      | OK  |     
-|               | Get Power (?)       |     |     |     |     |      | Failed    |
-|               | Get Remaining insulin |     |     |  OK |     |      | Failed    |
+|               | Get Power (?)       |     |     |     |     |      | OK  |
+|               | Get Remaining insulin |     |     |  OK |     |      | Failed - shows 0.0    |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK |     |      |     |
+| Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Failed - crashes App    |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
 |               | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
 |               | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
-| Configuration | Read Config         |     |     |  OK |     |      |     |
+| Configuration | Read Config         |     |     |  OK |     |      | OK  |
 
 NI-2 - Not implemented (not supported by Pump)
 
