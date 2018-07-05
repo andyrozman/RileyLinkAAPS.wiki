@@ -7,7 +7,7 @@ Medtronic
 * [[Medtronic development tasks]]
 * [[Test instructions - Medtronic]]
 * [[Test Cases - Medtronic (AAPS)]]
-* [[Test Cases - Medtronic (Roundtrip2RileyLinkAAPS)]]
+* [[Test Cases - Medtronic (RileyLinkAAPS)]]
 
 Omnipod
 * [[Roadmap for Omnipod development]]
