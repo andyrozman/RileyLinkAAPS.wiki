@@ -14,17 +14,17 @@ How to prepare:
 
 | Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
 |---------------|---------------------|-----|-----|-----|-----|------|-----|
-| Bolus         | Set Bolus           |     |  OK |  OK |     |      |     |
+| Bolus         | Set Bolus           |     |  OK |  OK |     |      | Failed    |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |  OK |  OK |      |     |
-|               | Cancel TBR          |     |     |  OK |  OK |      |     |
-|               | Get TBR             |     |     |  OK |     |      |     |     
-| Base/Status   | Get Model           |     |     |  OK |     |      |     |
-|               | Get Time            |     |     |  OK |     |      |     |
-|               | Get Settings        |     |     |  OK |     |      |     |     
-|               | Get Power (?)       |     |     |     |     |      |     |
-|               | Get Remaining insulin |     |     |  OK |     |      |     |
+| TBR           | Set TBR             |     |  OK |  OK |  OK |      | OK  |
+|               | Cancel TBR          |     |     |  OK |  OK |      | OK  |
+|               | Get TBR             |     |     |  OK |     |      | OK  |     
+| Base/Status   | Get Model           |     |     |  OK |     |      | OK  |
+|               | Get Time            |     |     |  OK |     |      | OK  |
+|               | Get Settings        |     |     |  OK |     |      | OK  |     
+|               | Get Power (?)       |     |     |     |     |      | Failed    |
+|               | Get Remaining insulin |     |     |  OK |     |      | Failed    |
 |               | Status suspended (NI) |     |     |     |     |      |     |
 | Basal Profile | Get Basal Profile   |     |     |  OK |     |      |     |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
