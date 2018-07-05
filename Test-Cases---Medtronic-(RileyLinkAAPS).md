@@ -9,6 +9,7 @@ How to prepare:
 6. On first screen click on "Wake and Tune" button. This should tune the frequency (folow in Logcat Tab)
 7. Click on last button (Show AAPS Cmd)
 8. On this screen you can test all the commands, after you have tested, just write in the table. As many poeple as can test the better... So Just write name and status of test (Ok, Failed (and why it failed).
+9. If status is Failed please open and Issue, mark it as Bug and put console output in the ticket with all info you have, then add number here in table
 
 ## List of commands
 
@@ -23,7 +24,7 @@ How to prepare:
 | Base/Status   | Get Model           |     |     |  OK |     |      | OK  |
 |               | Get Time            |     |     |  OK |     |      | OK  |
 |               | Get Settings        |     |     |  OK |     |      | OK  |     
-|               | Get Power (?)       |     |     |     |     |      | OK  |
+|               | Get Power           |     |     |  OK |     |      | OK  |
 |               | Get Remaining insulin |     |     |  OK |     |      | Failed - shows 0.0    |
 |               | Status suspended (NI) |     |     |     |     |      |     |
 | Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Failed - crashes App    |
