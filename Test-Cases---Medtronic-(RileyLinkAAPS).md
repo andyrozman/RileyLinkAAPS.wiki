@@ -27,7 +27,7 @@ How to prepare:
 |               | Get Power           |     |     |  OK |     |      | OK  |
 |               | Get Remaining insulin |     |     |  OK |     |      | Failed - shows 0.0    |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Failed - crashes App    |
+| Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Failed - crashes App #40   |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
