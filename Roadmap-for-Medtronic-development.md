@@ -20,8 +20,8 @@ Dates here are just **rough** estimates, and go out from premise that work will 
 
 **Milestone 1** - Prepare classes for CGMS decoding, and start decoding - 1.4.2019
 
-**Milestone 2** - Finalize decoding and reading from pump (1.6.2019)
+**Milestone 2** - Finalize decoding and reading from pump - 1.6.2019
 
-**Milestone 3** - Integrate into AAPS (1.7.2018)
+**Milestone 3** - Integrate into AAPS - 1.7.2019
 
-**Milestone 3** - Finalize CGMS integration (1.8.2018)
+**Milestone 3** - Finalize CGMS integration - 1.8.2019
