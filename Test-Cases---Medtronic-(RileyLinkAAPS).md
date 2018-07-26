@@ -25,7 +25,7 @@ How to prepare:
 |               | Get Time            |     |     |  OK |     |      | OK  |
 |               | Get Settings        |     |     |  OK |     |      | OK  |     
 |               | Get Power           |     |     |  OK |     |      | OK  |
-|               | Get Remaining insulin |     |     |  OK |     |      | Failed - shows 0.0 #41   |
+|               | Get Remaining insulin |     |     |  OK |     |      | OK - fixed by#41   |
 |               | Status suspended (NI) |     |     |     |     |      |     |
 | Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Failed - crashes App #40   |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
