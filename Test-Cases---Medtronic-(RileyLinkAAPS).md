@@ -15,7 +15,7 @@ How to prepare:
 
 | Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
 |---------------|---------------------|-----|-----|-----|-----|------|-----|
-| Bolus         | Set Bolus           |     |  OK |  OK |     |      | Failed #39  |
+| Bolus         | Set Bolus           |     |  OK |  OK |     |      | Fixed by #39  |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
 | TBR           | Set TBR             |     |  OK |  OK |  OK |      | OK  |
