@@ -15,19 +15,19 @@ How to prepare:
 
 | Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
 |---------------|---------------------|-----|-----|-----|-----|------|-----|
-| Bolus         | Set Bolus           |     |  OK |  OK |     |      | Fixed by #39  |
+| Bolus         | Set Bolus           |     |  OK |  OK |  OK |      | Fixed by #39  |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |  OK |  OK |      | OK  |
+| TBR           | Set TBR             |     |  OK |  OK | #48 |      | OK  |
 |               | Cancel TBR          |     |     |  OK |  OK |      | OK  |
-|               | Get TBR             |     |     |  OK |     |      | OK  |     
-| Base/Status   | Get Model           |     |     |  OK |     |      | OK  |
-|               | Get Time            |     |     |  OK |     |      | OK  |
-|               | Get Settings        |     |     |  OK |     |      | OK  |     
-|               | Get Power           |     |     |  OK |     |      | OK  |
-|               | Get Remaining insulin |     |     |  OK |     |      | OK - fixed by#41   |
+|               | Get TBR             |     |     |  OK |  OK |      | OK  |     
+| Base/Status   | Get Model           |     |     |  OK |  OK |      | OK  |
+|               | Get Time            |     |     |  OK |  OK |      | OK  |
+|               | Get Settings        |     |     |  OK | crash |      | OK  |     
+|               | Get Power           |     |     |  OK |  OK |      | OK  |
+|               | Get Remaining insulin |     |     |  OK |  OK |      | OK - fixed by#41   |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK |     |      | Ok - fixed either by #40 or 5e03d65a   |
+| Basal Profile | Get Basal Profile   |     |     |  OK | crash |      | Ok - fixed either by #40 or 5e03d65a   |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
