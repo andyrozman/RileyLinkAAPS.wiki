@@ -13,26 +13,26 @@ How to prepare:
 
 ## List of commands
 
-| Group         |      Command        | x12 | x15 | x22 | x23 | x53 | x54  | 
-|---------------|---------------------|-----|-----|-----|-----|------|-----|
+| Group         |      Command        | x12 | x15 | x22 | x23 |  x54  | 
+|---------------|---------------------|-----|-----|-----|-----|-----|
+| Tester        |                     | Andy |    | Andy | jcwarrior | alternateal | 
+|---------------|---------------------|-----|-----|-----|-----|-----|
 | Bolus         | Set Bolus           |     |  OK |  OK |  OK |      | Fixed by #39  |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
-|               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |  OK | OK fixed 58fa245 |      | OK  |
+| TBR           | Set TBR             |     |  OK |  OK | OK fixed (58fa245) |      | OK  |
 |               | Cancel TBR          |     |     |  OK |  OK |      | OK  |
 |               | Get TBR             |     |     |  OK |  OK |      | OK  |     
 | Base/Status   | Get Model           |     |     |  OK |  OK |      | OK  |
 |               | Get Time            |     |     |  OK |  OK |      | OK  |
-|               | Get Settings        |     |     |  OK | OK fixed 669b4c2 #49 |      | OK  |     
+|               | Get Settings        |     |     |  OK | OK fixed (#49) |      | OK  |     
 |               | Get Power           |     |     |  OK |  OK |      | OK  |
 |               | Get Remaining insulin |     |     |  OK |  OK |      | OK - fixed by#41   |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |      | Ok - fixed either by #40 or 5e03d65a   |
+| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |      | Ok - fixed (#40) |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
 |               | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
-|               | Status Ext. Bolus (NI)  |     |     |     |     |      |     |
 | Configuration | Read Config         |     |     |  OK |     |      | OK  |
 
 NI-2 - Not implemented (not supported by Pump)
@@ -44,3 +44,7 @@ NW - Not working
 ? - Not fully implemented
 
 WIP - Work in Progress
+
+**Commands not implemented**
+Get Bolus Status - not possible, needs to be done through history
+Status Ext. Bolus - not possible, needs to be done through history 
