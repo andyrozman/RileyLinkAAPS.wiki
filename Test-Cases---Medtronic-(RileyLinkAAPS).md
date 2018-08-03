@@ -23,7 +23,7 @@ How to prepare:
 |               | Get TBR             |     |     |  OK |  OK |      | OK  |     
 | Base/Status   | Get Model           |     |     |  OK |  OK |      | OK  |
 |               | Get Time            |     |     |  OK |  OK |      | OK  |
-|               | Get Settings        |     |     |  OK | crash |      | OK  |     
+|               | Get Settings        |     |     |  OK | crash #49 |      | OK  |     
 |               | Get Power           |     |     |  OK |  OK |      | OK  |
 |               | Get Remaining insulin |     |     |  OK |  OK |      | OK - fixed by#41   |
 |               | Status suspended (NI) |     |     |     |     |      |     |
