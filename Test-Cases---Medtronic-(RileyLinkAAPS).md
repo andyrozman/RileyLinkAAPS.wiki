@@ -17,22 +17,19 @@ How to prepare:
 |---------------|---------------------|-----|-----|-----|-----|-----|
 | Tester        |                     | Andy |    | Andy | jcwarrior | alternateal | 
 |---------------|---------------------|-----|-----|-----|-----|-----|
-| Bolus         | Set Bolus           |     |  OK |  OK |  OK |      | Fixed by #39  |
-|               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
-| TBR           | Set TBR             |     |  OK |  OK | OK fixed (58fa245) |      | OK  |
-|               | Cancel TBR          |     |     |  OK |  OK |      | OK  |
-|               | Get TBR             |     |     |  OK |  OK |      | OK  |     
-| Base/Status   | Get Model           |     |     |  OK |  OK |      | OK  |
-|               | Get Time            |     |     |  OK |  OK |      | OK  |
-|               | Get Settings        |     |     |  OK | OK fixed (#49) |      | OK  |     
-|               | Get Power           |     |     |  OK |  OK |      | OK  |
-|               | Get Remaining insulin |     |     |  OK |  OK |      | OK - fixed by#41   |
-|               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |      | Ok - fixed (#40) |
+| Bolus         | Set Bolus           |     |  OK |  OK |  OK | Fixed by #39  |
+| TBR           | Set TBR             |     |  OK |  OK | OK fixed (58fa245) | OK  |
+|               | Cancel TBR          |     |     |  OK |  OK | OK  |
+|               | Get TBR             |     |     |  OK |  OK | OK  |     
+| Base/Status   | Get Model           |     |     |  OK |  OK | OK  |
+|               | Get Time            |     |     |  OK |  OK | OK  |
+|               | Get Settings        |     |     |  OK | OK fixed (#49) | OK  |     
+|               | Get Power           |     |     |  OK |  OK | OK  |
+|               | Get Remaining insulin |     |     |  OK |  OK |  OK - fixed (#41)   |
+| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |  Ok - fixed (#40) |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
-| History       | Read History (WIP)  |     |     |     |     |      |     |
-| Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
-|               | Cancel Ext. Bolus (NI-2)  |     |     |     |     |      |     |
+| History       | Read History (WIP)  |     |     |     |     |      |
+| Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |
 | Configuration | Read Config         |     |     |  OK |     |      | OK  |
 
 NI-2 - Not implemented (not supported by Pump)
@@ -48,3 +45,6 @@ WIP - Work in Progress
 **Commands not implemented**
 Get Bolus Status - not possible, needs to be done through history
 Status Ext. Bolus - not possible, needs to be done through history 
+Status suspended - not possible, needs to be done through history
+Cancel Ext. Bolus (NI-2) - pump doesn't support this 
+Cancel Bolus - pump doesn't support this, but we will fake it a 
