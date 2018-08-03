@@ -43,8 +43,14 @@ NW - Not working
 WIP - Work in Progress
 
 **Commands not implemented**
+
 Get Bolus Status - not possible, needs to be done through history
+
 Status Ext. Bolus - not possible, needs to be done through history 
+
 Status suspended - not possible, needs to be done through history
+
 Cancel Ext. Bolus (NI-2) - pump doesn't support this 
-Cancel Bolus - pump doesn't support this, but we will fake it a 
+
+Cancel Bolus - pump doesn't support this, but we will fake it
+
