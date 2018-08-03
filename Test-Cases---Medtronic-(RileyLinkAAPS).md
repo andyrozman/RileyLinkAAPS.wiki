@@ -18,7 +18,7 @@ How to prepare:
 | Bolus         | Set Bolus           |     |  OK |  OK |  OK |      | Fixed by #39  |
 |               | Cancel Bolus (NI-2) |     |     |     |     |      |     |
 |               | Get Bolus (NI)      |     |     |     |     |      |     |    
-| TBR           | Set TBR             |     |  OK |  OK | #48 |      | OK  |
+| TBR           | Set TBR             |     |  OK |  OK | OK fixed 58fa245 |      | OK  |
 |               | Cancel TBR          |     |     |  OK |  OK |      | OK  |
 |               | Get TBR             |     |     |  OK |  OK |      | OK  |     
 | Base/Status   | Get Model           |     |     |  OK |  OK |      | OK  |
@@ -27,7 +27,7 @@ How to prepare:
 |               | Get Power           |     |     |  OK |  OK |      | OK  |
 |               | Get Remaining insulin |     |     |  OK |  OK |      | OK - fixed by#41   |
 |               | Status suspended (NI) |     |     |     |     |      |     |
-| Basal Profile | Get Basal Profile   |     |     |  OK | crash |      | Ok - fixed either by #40 or 5e03d65a   |
+| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |      | Ok - fixed either by #40 or 5e03d65a   |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |     |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |     |
