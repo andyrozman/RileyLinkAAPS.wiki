@@ -26,7 +26,7 @@ How to prepare:
 |               | Get Settings        |     |     |  OK | OK fixed (#49) | OK  |     
 |               | Get Power           |     |     |  OK |  OK | OK  |
 |               | Get Remaining insulin |     |     |  OK |  OK |  OK - fixed (#41)   |
-| Basal Profile | Get Basal Profile   |     |     |  OK | crash #40 |  Ok - fixed (#40) |
+| Basal Profile | Get Basal Profile   |     |     |  OK | OK fixed #40 #51 |  Ok - fixed (#40) |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |
