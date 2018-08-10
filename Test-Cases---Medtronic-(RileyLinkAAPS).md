@@ -17,8 +17,8 @@ How to prepare:
 |---------------|---------------------|-----|-----|-----|-----|-----|
 | Tester        |                     | Andy |    | Andy | jcwarrior | alternateal | 
 |---------------|---------------------|-----|-----|-----|-----|-----|
-| Bolus         | Set Bolus           |     |  OK |  OK |  OK | Fixed by #39  |
-| TBR           | Set TBR             |     |  OK |  OK | OK fixed (58fa245) | OK  |
+| Bolus         | Set Bolus           |     |     |  OK |  OK | Fixed by #39  |
+| TBR           | Set TBR             |     |     |  OK | OK fixed (58fa245) | OK  |
 |               | Cancel TBR          |     |     |  OK |  OK | OK  |
 |               | Get TBR             |     |     |  OK |  OK | OK  |     
 | Base/Status   | Get Model           |     |     |  OK |  OK | OK  |
