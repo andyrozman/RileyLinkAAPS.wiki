@@ -13,7 +13,7 @@ How to prepare:
 
 ## List of commands
 
-| Group         |      Command        | x12 | x15 | x22 | x23 |  x54  | x54_veo |
+| Group         |      Command        | x12 | x15 | x22 | x23 |  x54  | 754_veo |
 |---|---|---|---|---|---|---|---|
 | Tester        |                     | Andy |    | Andy | jcwarrior | alternateal | lytrix |
 | Bolus         | Set Bolus           |     |     |  OK |  OK | Fixed by #39  | OK | OK |
