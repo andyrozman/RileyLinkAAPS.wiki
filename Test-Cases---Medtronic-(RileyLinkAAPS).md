@@ -15,17 +15,17 @@ How to prepare:
 
 | Group         |      Command        | x12 | x15 | x22 | x23 |  x54  | 754_veo |
 |---|---|---|---|---|---|---|---|
-| Tester        |                     | Andy |    | Andy | jcwarrior | alternateal | lytrix |
-| Bolus         | Set Bolus           |     |     |  OK |  OK | Fixed by #39  | OK | OK |
-| TBR           | Set TBR             |     |     |  OK | OK fixed (58fa245) | OK  | OK |
-|               | Cancel TBR          |     |     |  OK |  OK | OK  | OK |
-|               | Get TBR             |     |     |  OK |  OK | OK  | OK |     
-| Base/Status   | Get Model           |     |     |  OK |  OK | OK  | OK |
-|               | Get Time            |     |     |  OK |  OK | OK  | OK |
-|               | Get Settings        |     |     |  OK | OK fixed (#49) | OK | OK |     
-|               | Get Power           |     |     |  OK | OK | OK | OK | 
-|               | Get Remaining insulin |     |     |  OK | OK |  OK - fixed (#41) | OK |
-| Basal Profile | Get Basal Profile   |     |     |  OK | OK fixed #40 #51 |  Ok - fixed (#40) | OK |
+| Tester        |                     | Andy | dabear| Andy | jcwarrior | alternateal | lytrix |
+| Bolus         | Set Bolus           |     | OK  |  OK |  OK | Fixed by #39  | OK | OK |
+| TBR           | Set TBR             |     |  OK  |  OK | OK fixed (58fa245) | OK  | OK |
+|               | Cancel TBR          |     |  OK |  OK |  OK | OK  | OK |
+|               | Get TBR             |     |  OK |  OK |  OK | OK  | OK |     
+| Base/Status   | Get Model           |     |  OK |  OK |  OK | OK  | OK |
+|               | Get Time            |     |  OK |  OK |  OK | OK  | OK |
+|               | Get Settings        |     |  OK |  OK | OK fixed (#49) | OK | OK |     
+|               | Get Power           |     |  OK |  OK | OK | OK | OK | 
+|               | Get Remaining insulin |     |  OK |  OK | OK |  OK - fixed (#41) | OK |
+| Basal Profile | Get Basal Profile   |     | OK |  OK | OK fixed #40 #51 |  Ok - fixed (#40) | OK |
 |               | Set Basal Profile (NI-2)   |     |     |     |     |      |
 | History       | Read History (WIP)  |     |     |     |     |      |
 | Ext. Bolus    | Ext. Bolus (NI)     |     |     |     |     |      |
