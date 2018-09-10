@@ -4,15 +4,15 @@ This is test page to test all commands again, since we made several changes when
 
 | Group         |      Command        | x12 (RL1) | x12 (RL2) | x15 (RL1)| x15 (RL2) | x22 (RL1)| x22 (RL2) | x23 (RL1) | x23 (RL2) |  x54 (RL1)  | x54 (RL2) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Tester        |                     |     |   |   |   |   |   |   |   |   |
-| Bolus         | Set Bolus           |     |   |   |   |   |   |   |   |   |
-| TBR           | Set TBR             |     |   |   |   |   |   |   |   |   |
-|               | Cancel TBR          |     |   |   |   |   |   |   |   |   |
-|               | Get TBR             |     |   |   |   |   |   |   |   |   |     
-| Base/Status   | Get Model           |     |   |   |   |   |   |   |   |   |
-|               | Get Time            |     |   |   |   |   |   |   |   |   |
-|               | Get Settings        |     |   |   |   |   |   |   |   |   |     
-|               | Get Power           |     |   |   |   |   |   |   |   |   | 
-|               | Get Remaining insulin |     |   |   |   |   |   |   |   |   |
-| Basal Profile | Get Basal Profile   |     |   |   |   |   |   |   |   |   |
-| Configuration | Read Config         |     |   |   |   |   |   |   |   |   |
+| Tester        |                     |     |   |   |   |   |   | TeleRiddler  |   |   |
+| Bolus         | Set Bolus           |     |   |   |   |   |   | OK |   |   |
+| TBR           | Set TBR             |     |   |   |   |   |   | OK |   |   |
+|               | Cancel TBR          |     |   |   |   |   |   | OK |   |   |
+|               | Get TBR             |     |   |   |   |   |   | OK |   |   |     
+| Base/Status   | Get Model           |     |   |   |   |   |   | OK |   |   |
+|               | Get Time            |     |   |   |   |   |   | OK |   |   |
+|               | Get Settings        |     |   |   |   |   |   | OK |   |   |     
+|               | Get Power           |     |   |   |   |   |   | OK |   |   | 
+|               | Get Remaining insulin |     |   |   |   |   |   | OK |   |   |
+| Basal Profile | Get Basal Profile   |     |   |   |   |   |   | OK |   |   |
+| Configuration | Read Config         |     |   |   |   |   |   | OK |   |   |
