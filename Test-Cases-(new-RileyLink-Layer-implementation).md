@@ -9,11 +9,10 @@ This is test page to test all commands again, since we made several changes when
 | TBR           | Set TBR             |     |   |   |   |   |   |   |   |   |
 |               | Cancel TBR          |     |   |   |   |   |   |   |   |   |
 |               | Get TBR             |     |   |   |   |   |   |   |   |   |     
-| Base/Status   | Get Model           |     |  OK |  OK |  OK | OK  | OK |
-|               | Get Time            |     |  OK |  OK |  OK | OK  | OK |
-|               | Get Settings        |     |  OK |  OK | OK fixed (#49) | OK | OK |     
-|               | Get Power           |     |  OK |  OK | OK | OK | OK | 
-|               | Get Remaining insulin |     |  OK |  OK | OK |  OK - fixed (#41) | OK |
-| Basal Profile | Get Basal Profile   |     | OK |  OK | OK fixed #40 #51 |  Ok - fixed (#40) | OK |
-
-| Configuration | Read Config         |     |     |  OK |     |      | |
+| Base/Status   | Get Model           |     |   |   |   |   |   |   |   |   |
+|               | Get Time            |     |   |   |   |   |   |   |   |   |
+|               | Get Settings        |     |   |   |   |   |   |   |   |   |     
+|               | Get Power           |     |   |   |   |   |   |   |   |   | 
+|               | Get Remaining insulin |     |   |   |   |   |   |   |   |   |
+| Basal Profile | Get Basal Profile   |     |   |   |   |   |   |   |   |   |
+| Configuration | Read Config         |     |   |   |   |   |   |   |   |   |
