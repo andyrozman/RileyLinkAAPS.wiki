@@ -6,11 +6,11 @@
 
 **Milestone 3** - Add some of basic commands without dependence on current task structure (currently there is a lot of tasks passed left and right, but for use in AAPS that is totally unrealistic to work, so we need to use Tasks/IPC Messages only for initialisation part and create State machine, so that reconnecting and command execution is done directly (synchronously). Make RL communication more stable. - 15.7.2018 (**DONE** - 16.6.2018)
 
-**Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018 
+**Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018 (**DONE**)
 
-**Milestone 5** - Integrate all commands into AAPS - 15.9.2018
+**Milestone 5** - Integrate all commands into AAPS, add RileyLink 2 support - 15.9.2018 (WIP)
 
-**Milestone 6** - Start working on history retrieval, when AAPS plugin starts and after communication with pump is reestablished. Look at Combo code as a sample. - 15.10.2018
+**Milestone 6** - Start working on history retrieval, when AAPS plugin starts and after communication with pump is reestablished. Look at Combo code as a sample. - 15.10.2018 (WIP)
 
 **Milestone 7** - Finalize plugin and add it into main repository dev branch (maybe with engineering mode enabled) - 15.11.2018
 
