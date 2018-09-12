@@ -6,13 +6,13 @@ This is test page to test all commands again, since we made several changes when
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Tester        |                     |     |   |   | Emma |   |   | | TeleRiddler |   |
 | Bolus         | Set Bolus           |     |   |   | OK |   |   | | OK |   |
-| TBR           | Set TBR             |     |   |   | NO |   |   | | OK |   |
-|               | Cancel TBR          |     |   |   | NO |   |   | | OK |   |
+| TBR           | Set TBR             |     |   |   | OK |   |   | | OK |   |
+|               | Cancel TBR          |     |   |   | OK |   |   | | OK |   |
 |               | Get TBR             |     |   |   | OK |   |   | | OK |   |     
 | Base/Status   | Get Model           |     |   |   | OK |   |   | | OK |   |
 |               | Get Time            |     |   |   | OK |   |   | | OK |   |
 |               | Get Settings        |     |   |   | OK |   |   | | OK |   |     
 |               | Get Power           |     |   |   | OK |   |   | | OK |   | 
 |               | Get Remaining insulin |     |   |   | OK |   |   | | OK |   |
-| Basal Profile | Get Basal Profile   |     |   |   | NO |   |   | | OK |   |
+| Basal Profile | Get Basal Profile   |     |   |   | NO (Needs GetBasalProfileSTD and then works) |   |   | | OK |   |
 | Configuration | Read Config         |     |   |   | OK |   |   | | OK |   |
