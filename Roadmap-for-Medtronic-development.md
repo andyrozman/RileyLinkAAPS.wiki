@@ -8,11 +8,11 @@
 
 **Milestone 4** - Integrate framework and some commands into AAPS so that people can start testing - 15.8.2018 (**DONE**)
 
-**Milestone 5** - Integrate all commands into AAPS, add RileyLink 2 support - 15.9.2018 (WIP)
+**Milestone 5** - Integrate all commands into AAPS, add RileyLink 2 support - 30.9.2018 (WIP)
 
-**Milestone 6** - Start working on history retrieval, when AAPS plugin starts and after communication with pump is reestablished. Look at Combo code as a sample. - 15.10.2018 (WIP)
+**Milestone 6** - Start working on history retrieval, when AAPS plugin starts and after communication with pump is reestablished. Look at Combo code as a sample. - 30.10.2018 (WIP)
 
-**Milestone 7** - Finalize plugin and add it into main repository dev branch (maybe with engineering mode enabled) - 15.11.2018
+**Milestone 7** - Finalize plugin and add it into main repository dev branch (maybe with engineering mode enabled) - 30.11.2018
 
 # Milestones for CGMS Implementation/Integration (project Medtronic-CGMS)
 
