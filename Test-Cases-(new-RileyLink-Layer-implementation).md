@@ -14,5 +14,5 @@ This is test page to test all commands again, since we made several changes when
 |               | Get Settings        |     |   |   | OK |   |   | OK | OK |   |     
 |               | Get Power           |     |   |   | OK |   |   | OK | OK |   | 
 |               | Get Remaining insulin |     |   |   | OK |   |   | OK | OK |   |
-| Basal Profile | Get Basal Profile   |     |   |   | NO (Needs GetBasalProfileSTD and then works) |   |   | Empty | OK |   |
+| Basal Profile | Get Basal Profile   |     |   |   | NO (Needs GetBasalProfileSTD and then works) |   |   | Fixed on commit 370e0f1 | OK |   |
 | Configuration | Read Config         |     |   |   | OK |   |   | | OK |   |
