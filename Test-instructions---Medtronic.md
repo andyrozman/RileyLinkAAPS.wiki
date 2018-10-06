@@ -19,7 +19,7 @@ When there is something to test it will be added here. After we have done Milest
 - Set profile to STD. This will be the only profile we will use.
 - Set TBR type to Absolute (not Percent)
 - Set correct profile pattern for STD on your Pump (needs to be the same as on NS or AAPS)
-- Enable engineering mode on AAPS (This will make Medtronic option visible in Pumps)
+- **Enable engineering mode on AAPS (This will make Medtronic option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Update-to-new-version.html?highlight=engineering%20mode).
 
 
 ## Important note
