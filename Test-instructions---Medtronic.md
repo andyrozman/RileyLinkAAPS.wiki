@@ -39,14 +39,14 @@ What is working:
 - connection checking and try to make plugin more robust to sudden connection changes
 - Tunning changes
 - fixed configuration... 
-Now most what was done was in stability area. I expected we will still getting few exception and I will try to fix them ASAP. I will create "releases" more often now (I hope to do it every 1-2 weeks), so that you guys can test with newest options. We still don't get status from pump (no reading of history yet, but I am almost done with that so I hope to get it done in time for next "release", also we are missing setting of basal profile, which is also being worked on.
+- Now most what was done was in stability area. I expected we will still getting few exception and I will try to fix them ASAP. I will create "releases" more often now (I hope to do it every 1-2 weeks), so that you guys can test with newest options. We still don't get status from pump (no reading of history yet, but I am almost done with that so I hope to get it done in time for next "release", also we are missing setting of basal profile, which is also being worked on.
 
 [0.4](https://github.com/andyrozman/AndroidAPS/releases/tag/MDT_0.4)
 - about 10 fixes, I noticed on Fabric server (its server that logs all exceptions and problems) for problems you seem to be having
 - added additional logging for 2 problems that seem to happen and are really unexplainable
 - upgraded to RC14
 - added command SetBasalProfile
-I discovered two weird problems and I would ask any tester, just to make sure that they don't happen on his phone... After testing, please look for "=============" in your log files, which mark both this problems.
+- I discovered two weird problems and I would ask any tester, just to make sure that they don't happen on his phone... After testing, please look for "=============" in your log files, which mark both this problems.
 
 On [medtronic_andy](https://github.com/andyrozman/AndroidAPS/tree/medtronic_andy) work is continuing, by adding last big functionality - pump history. While parsing should work correctly, there might be sometimes problems with 512 and 515, if you notice something going wrong, please let me know.
 
