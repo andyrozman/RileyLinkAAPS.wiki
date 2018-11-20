@@ -1,7 +1,3 @@
-Nothing so far, when app is working, people can do tests with this app, real testing with AAPS will start at later time. 
-
-When there is something to test it will be added here. After we have done Milestone 1 (10.6.2018), we can start with testing with this App. I will add test tasks here then.
-
 ## Requirement for testing
 - RileyLink device with correct firmware (for 900 Mhz) - This is default shipped firmware, so it should work Out-Of-The-Box
 - Compatible pump:
@@ -18,11 +14,41 @@ When there is something to test it will be added here. After we have done Milest
 - Set Max Bolus from your Pump to Medtronic configuration (max is 25).
 - Set profile to STD. This will be the only profile we will use.
 - Set TBR type to Absolute (not Percent)
-- Set correct profile pattern for STD on your Pump (needs to be the same as on NS or AAPS)
+- Disable Auto-rotate on your phone
+- In AAPS go to Maintenance and select Log settings, disable option "Autosens" (this options produces a lot of entries, which creates big log files, and data there is not important for MDT testing)
 - **Enable engineering mode on AAPS (This will make Medtronic option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Update-to-new-version.html?highlight=engineering%20mode).
-
+- If you are new tester with medtronic, please download latest "release". After you have tested for a while, you can upgrade to my development branch, but be prepared that not everything will work.
 
 ## Important note
 - You must not use CGMS with pump you use for AAPS
+
+## History of Test releases (and main branch)
+I regularly release new tags, so that people can start testing, last release was 0.4 and it contained support for most of functionalties, except reading of History data (which in turn returns status of the pump)
+
+[0.1](https://github.com/andyrozman/AndroidAPS/releases/tag/MDT_0.1) - Initial integration
+What is working: 
+  - Bolus, 
+  - TBR 
+  - Getting statuses: Remaining Insulin, Remaining power, Pump Time
+  - Checking settings on pump and compare with AAPS configuration
+
+[0.2](https://github.com/andyrozman/AndroidAPS/releases/tag/MDT_0.2) - Support for RileyLink v2
+
+[0.3](https://github.com/andyrozman/AndroidAPS/releases/tag/MDT_0.3) 
+- fixing a lot of problems from Fabric server (I can sort-of see what exception happen if you don't change app/build.gradle SO PLEASE DONT CHANGE IT). 
+- connection checking and try to make plugin more robust to sudden connection changes
+- Tunning changes
+- fixed configuration... 
+Now most what was done was in stability area. I expected we will still getting few exception and I will try to fix them ASAP. I will create "releases" more often now (I hope to do it every 1-2 weeks), so that you guys can test with newest options. We still don't get status from pump (no reading of history yet, but I am almost done with that so I hope to get it done in time for next "release", also we are missing setting of basal profile, which is also being worked on.
+
+[0.4](https://github.com/andyrozman/AndroidAPS/releases/tag/MDT_0.4)
+- about 10 fixes, I noticed on Fabric server (its server that logs all exceptions and problems) for problems you seem to be having
+- added additional logging for 2 problems that seem to happen and are really unexplainable
+- upgraded to RC14
+- added command SetBasalProfile
+I discovered two weird problems and I would ask any tester, just to make sure that they don't happen on his phone... After testing, please look for "=============" in your log files, which mark both this problems.
+
+On [medtronic_andy](https://github.com/andyrozman/AndroidAPS/tree/medtronic_andy) work is continuing, by adding last big functionality - pump history. While parsing should work correctly, there might be sometimes problems with 512 and 515, if you notice something going wrong, please let me know.
+
 
 
