@@ -18,6 +18,11 @@
 - In AAPS go to Maintenance and select Log settings, disable option "Autosens" (this options produces a lot of entries, which creates big log files, and data there is not important for MDT testing)
 - **Enable engineering mode on AAPS (This will make Medtronic option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Update-to-new-version.html?highlight=engineering%20mode).
 - If you are new tester with medtronic, please download latest "release". After you have tested for a while, you can upgrade to my development branch, but be prepared that not everything will work.
+- **Do not pair RileyLink with your Phone**. If you paired your RL, then AAPS won't be able to find it in configuration.
+- It might happen that Wizard won't work for you. If this is the case select Virtual Pump and finish the wizard, and when you are out of wizard, go to Config Builder, select Medtronic and configure
+- Enable remote mode on Pump (Utilities -> Remote Options, Select Yes, and on next screen do Add ID and add dummy id (111111 or something). You need to at least one ID on that Remote IDs list.
+- Serial number is located on back side of your pump (SN). You need to add only numbers from that SN (6 digits).
+- When pump shows Low Battery, all the communication will stop. 
 
 ## Important note
 - You must not use CGMS with pump you use for AAPS
