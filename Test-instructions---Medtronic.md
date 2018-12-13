@@ -53,7 +53,28 @@ What is working:
 - added command SetBasalProfile
 - I discovered two weird problems and I would ask any tester, just to make sure that they don't happen on his phone... After testing, please look for "=============" in your log files, which mark both this problems.
 
-On [medtronic_andy](https://github.com/andyrozman/AndroidAPS/tree/medtronic_andy) work is continuing, by adding last big functionality - pump history. While parsing should work correctly, there might be sometimes problems with 512 and 515, if you notice something going wrong, please let me know.
+[0.5](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.5)
+What changes are here:
+- downloading of pump history (every 5 minutes)
+- changes in handling of errors durring communication (if any commands fail, it is retried (2 retries, 3 tries all together)
+- switching frequency from US to WW for first connection
+- refactoring on encoding
+- refactoring pump handling (no more empty warnings when action was in error, logging refactored, working with refreshes (so that we don't do too many calls))
+- improvment in stability
+
+What still needs to be done:
+- determining status from history (50% DONE)
+- Pump History page (from Medtronic tab) - Showing history for last 36 hours (30% DONE)
+- process Treatments and store them in Db  (0% DONE)
+- process Daily Status and store them in Db (30% DONE)
+- Scan for RL refactoring (50% DONE)
+- Medtronic tab, for executng commands with response (similar to Loop) (0% DONE)
+
+Most of big stuff is done, what is left are just small things... so please start testing and if you find a problem, please open ticket on RileyLinkAAPS (please check if someone has opened the same bug)... If you notice that AAPS is taking longer to respond (when communicating with pump), please let me know (I might need to change communication again, if pump communication is stoping normal functioning of AAPS).
+ 
+
+
+On [medtronic_andy](https://github.com/andyrozman/AndroidAPS/tree/medtronic_andy) work is continuing... While parsing should work correctly, there might be sometimes problems with 512 and 515, if you notice something going wrong, please let me know.
 
 
 
