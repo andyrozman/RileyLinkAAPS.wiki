@@ -56,19 +56,22 @@ What is working:
 [0.5](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.5)
 What changes are here:
 - downloading of pump history (every 5 minutes)
-- changes in handling of errors durring communication (if any commands fail, it is retried (2 retries, 3 tries all together)
+- changes in handling of errors during communication (if any commands fail, it is retried (2 retries, 3 tries all together)
 - switching frequency from US to WW for first connection
 - refactoring on encoding
 - refactoring pump handling (no more empty warnings when action was in error, logging refactored, working with refreshes (so that we don't do too many calls))
-- improvment in stability
+- improvement in stability
 
-What still needs to be done:
+##What still needs to be done:
 - determining status from history (50% DONE)
-- Pump History page (from Medtronic tab) - Showing history for last 36 hours (30% DONE)
+- Pump History page (from Medtronic tab) - Showing history for last 36 hours (50% DONE)
 - process Treatments and store them in Db  (0% DONE)
 - process Daily Status and store them in Db (30% DONE)
+- extend Bolus and Bolus cancel (40% done)
 - Scan for RL refactoring (50% DONE)
 - Medtronic tab, for executng commands with response (similar to Loop) (0% DONE)
+- Hardware Encoding (in RileyLink) instead of Software one
+- Reset RL configuration command
 
 Most of big stuff is done, what is left are just small things... so please start testing and if you find a problem, please open ticket on RileyLinkAAPS (please check if someone has opened the same bug)... If you notice that AAPS is taking longer to respond (when communicating with pump), please let me know (I might need to change communication again, if pump communication is stoping normal functioning of AAPS).
  
