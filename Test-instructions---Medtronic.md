@@ -62,7 +62,7 @@ What changes are here:
 - refactoring pump handling (no more empty warnings when action was in error, logging refactored, working with refreshes (so that we don't do too many calls))
 - improvement in stability
 
-##What still needs to be done:
+## What still needs to be done:
 - determining status from history (50% DONE)
 - Pump History page (from Medtronic tab) - Showing history for last 36 hours (50% DONE)
 - process Treatments and store them in Db  (0% DONE)
