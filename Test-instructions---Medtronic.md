@@ -1,3 +1,24 @@
+## Info about project
+Since I started getting mails and I don't like to repeat myself, I decided to post some QAs here.
+
+### Where are the binaries?
+AAPS (Android APS) is Do-It-Yourself project, which means you have to build binaries yourself.
+
+### Can I use AAPS Medtronic plugin on live person?
+No. We are still in development, and while we are almost finished, we still have some hickups, that make plugin unreliable. 
+
+### When will be Medtronic plugin released?
+There is no definite date yet, but my hopes are that I will be able to merge this repository, to main repository and it will be released with next release sometime after April 2019. If you want more detailed info, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/andyrozman/RileyLinkAAPS/projects/1) and some of info is also here in section "What still needs to be done"
+
+### Where is "our" gitter room
+Like I said most of communication happens in our gitter room which can be reached on following link: https://gitter.im/RileyLinkAAPS/Lobby
+
+### How to configure Pump and RileyLink to start
+If you continue on this page, there should be all instructions needed. I will create separate instructions page soon, because we will need it for when the plugin is released. 
+
+### More QA
+If you think I forgot any of QA, please send me the mail and I will update it.
+
 ## Requirement for testing
 - RileyLink device with correct firmware (for 900 Mhz) - This is default shipped firmware, so it should work Out-Of-The-Box
 - Compatible pump:
@@ -68,9 +89,9 @@ What changes are here:
 - process Treatments and store them in Db  (0% DONE)
 - process Daily Status and store them in Db (30% DONE)
 - extend Bolus and Bolus cancel (40% done)
-- Scan for RL refactoring (50% DONE)
+- Scan for RL refactoring (95% DONE)
 - Medtronic tab, for executng commands with response (similar to Loop) (0% DONE)
-- Hardware Encoding (in RileyLink) instead of Software one
+- Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
 - Reset RL configuration command
 
 Most of big stuff is done, what is left are just small things... so please start testing and if you find a problem, please open ticket on RileyLinkAAPS (please check if someone has opened the same bug)... If you notice that AAPS is taking longer to respond (when communicating with pump), please let me know (I might need to change communication again, if pump communication is stoping normal functioning of AAPS).
