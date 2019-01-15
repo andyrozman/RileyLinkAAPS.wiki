@@ -83,14 +83,20 @@ What changes are here:
 - refactoring pump handling (no more empty warnings when action was in error, logging refactored, working with refreshes (so that we don't do too many calls))
 - improvement in stability
 
+[0.6](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.6)
+- bolus finalized: added delay before bolus is delivered (configurable 5, 10, 15s) and if cancel is issued, after delay, and bolus was already sent to pump, message is displayed saying that you need to manually stop the pump to cancel bolus
+- BLE Scanner refactored and finished (removed un-needed code)
+- fixed 5 most common Crashalytics errors found (errors happened while you were testing), should improve stability
+- fixed Basal Profile problem (I hope)
+- started on decoding DailyTotals History entries (one of few not yet decoded and needed)
+
 ## What still needs to be done:
 - determining status from history (50% DONE)
 - Pump History page (from Medtronic tab) - Showing history for last 36 hours (50% DONE)
 - process Treatments and store them in Db  (0% DONE)
 - process Daily Status and store them in Db (30% DONE)
-- extend Bolus and Bolus cancel (40% done)
-- Scan for RL refactoring (95% DONE)
-- Medtronic tab, for executng commands with response (similar to Loop) (0% DONE)
+- process Pump Stop and Resume events
+- Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
 - Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
 - Reset RL configuration command
 
