@@ -5,9 +5,8 @@ Build from [andyrozman/AndroidAPS](https://github.com/andyrozman/AndroidAPS), br
 
 Please test speed of Bolus delivery for 0.5 U, 1 U, 5 U and 10 U. Test each value 3 times, and write max delivery time out of 3.
 
----
+
 | Device \ Amount  | __0.5__ | __ 1 __ | __ 5 __ | __ 10 __ |
----
 | xxx |    |   |   |   |    
 | xxx |    |   |   |   |    
 | xxx |    |   |   |   |    
