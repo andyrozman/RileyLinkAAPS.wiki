@@ -5,7 +5,7 @@ Since I started getting mails and I don't like to repeat myself, I decided to po
 AAPS (Android APS) is Do-It-Yourself project, which means you have to build binaries yourself.
 
 ### Can I use AAPS Medtronic plugin on live person?
-No. We are still in development, and while we are almost finished, we still have some hickups, that make plugin unreliable. 
+NO. We are still in development, and while we are almost finished, we still have some hickups, that make plugin unreliable. 
 
 ### When will be Medtronic plugin released?
 There is no definite date yet, but my hopes are that I will be able to merge this repository, to main repository and it will be released with next release sometime after April 2019. If you want more detailed info, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/andyrozman/RileyLinkAAPS/projects/1) and some of info is also here in section "What still needs to be done"
@@ -90,7 +90,7 @@ What changes are here:
 - fixed Basal Profile problem (I hope)
 - started on decoding DailyTotals History entries (one of few not yet decoded and needed)
 
-## What still needs to be done:
+## What still needs to be done: (Detailed list can be found [here] (https://github.com/andyrozman/RileyLinkAAPS/projects/1))
 - determining status from history (50% DONE)
 - Pump History page (from Medtronic tab) - Showing history for last 36 hours (50% DONE)
 - process Treatments and store them in Db  (0% DONE)
