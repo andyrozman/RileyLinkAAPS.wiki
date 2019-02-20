@@ -90,15 +90,22 @@ What changes are here:
 - fixed Basal Profile problem (I hope)
 - started on decoding DailyTotals History entries (one of few not yet decoded and needed)
 
-## What still needs to be done: (Detailed list can be found [here] (https://github.com/andyrozman/RileyLinkAAPS/projects/1))
-- determining status from history (50% DONE)
-- Pump History page (from Medtronic tab) - Showing history for last 36 hours (50% DONE)
-- process Treatments and store them in Db  (0% DONE)
-- process Daily Status and store them in Db (30% DONE)
-- process Pump Stop and Resume events
-- Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
-- Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
-- Reset RL configuration command
+[0.7](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.7)
+- merge of /dev branch (13.2.2019)
+- finished decoding dailyTotals
+- fixed some Crashalytics errors
+- fixed problem with settings on 554 (reporting problem with max bolus)
+- Pump History page (from Medtronic tab) - Showing history for last 36 hours
+- fixed set/get of BasalProfiles
+
+## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1)
+- (0.8) process Treatments and store them in Db  (0% DONE)
+- (0.8) process Daily Status and store them in Db (70% DONE)
+- (0.9) process Pump Stop and Resume events
+- (0.9) determining status from history (50% DONE)
+- (0.9) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
+- (0.10) Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
+- (0.11) Reset RL configuration command
 
 Most of big stuff is done, what is left are just small things... so please start testing and if you find a problem, please open ticket on RileyLinkAAPS (please check if someone has opened the same bug)... If you notice that AAPS is taking longer to respond (when communicating with pump), please let me know (I might need to change communication again, if pump communication is stoping normal functioning of AAPS).
  
