@@ -8,7 +8,7 @@ AAPS (Android APS) is Do-It-Yourself project, which means you have to build bina
 NO. We are still in development, and while we are almost finished, we still have some hickups, that make plugin unreliable. 
 
 ### When will be Medtronic plugin released?
-There is no definite date yet, but my hopes are that I will be able to merge this repository, to main repository and it will be released with next release sometime after April 2019. If you want more detailed info, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/andyrozman/RileyLinkAAPS/projects/1) and some of info is also here in section "What still needs to be done"
+There is no definite date yet, but my hopes are that I will be able to merge this repository, to main repository and it will be released with next release sometime after May 2019. If you want more detailed info, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/andyrozman/RileyLinkAAPS/projects/1) and some of info is also here in section "What still needs to be done"
 
 ### Where is "our" gitter room
 Like I said most of communication happens in our gitter room which can be reached on following link: https://gitter.im/RileyLinkAAPS/Lobby
@@ -98,11 +98,18 @@ What changes are here:
 - Pump History page (from Medtronic tab) - Showing history for last 36 hours
 - fixed set/get of BasalProfiles
 
+[0.8](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.8)
+- process Treatments/Boluses and store them in Db
+- determining status from history
+- prevent multiple refreshes in queue
+- set driver to busy when wake up/tuning is made
+- when bolus is delivering pump can't be used (we set driver to busy when bolus is delivering, so that no new commands are processed)
+- fixed over 30 crashalytic problems
+- merge to latest 2.2.3-dev (7.4.2019)
+
 ## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1)
-- (0.8) process Treatments and store them in Db  (0% DONE)
-- (0.8) process Daily Status and store them in Db (70% DONE)
+- (0.9) process Daily Status and store them in Db (90% DONE)
 - (0.9) process Pump Stop and Resume events
-- (0.9) determining status from history (50% DONE)
 - (0.9) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
 - (0.10) Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
 - (0.11) Reset RL configuration command
