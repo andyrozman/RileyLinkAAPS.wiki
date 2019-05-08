@@ -10,7 +10,7 @@ Medtronic
 * [[Test Cases - Medtronic (RileyLinkAAPS)]]
 
 Medtronic for release
-* [[Medtronic-Pumps]
+* https://github.com/andyrozman/RileyLinkAAPS/wiki/Medtronic-Pumps
 
 Omnipod
 * [[Roadmap for Omnipod development]]
