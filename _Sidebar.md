@@ -9,5 +9,8 @@ Medtronic
 * [[Test Cases - Medtronic (AAPS)]]
 * [[Test Cases - Medtronic (RileyLinkAAPS)]]
 
+Medtronic for release
+* [[Medtronic-Pumps]
+
 Omnipod
 * [[Roadmap for Omnipod development]]
