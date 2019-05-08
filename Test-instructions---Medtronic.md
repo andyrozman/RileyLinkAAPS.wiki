@@ -107,10 +107,16 @@ What changes are here:
 - fixed over 30 crashalytic problems
 - merge to latest 2.2.3-dev (7.4.2019)
 
+[0.9](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.9)
+- fixes with process of Treatment (Bolus) records from Pump
+- processing of TDD entries
+- processing TBR history records
+- lot of Crashalytic error fixed
+- merged to latest 2.3-dev (3.5.2019)
+
 ## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1)
-- (0.9) process Daily Status and store them in Db (90% DONE)
-- (0.9) process Pump Stop and Resume events
-- (0.9) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
+- (0.10) process Pump Stop and Resume events
+- (0.10) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
 - (0.10) Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
 - (0.11) Reset RL configuration command
 
