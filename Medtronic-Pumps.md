@@ -8,7 +8,7 @@ This software is part of a DIY artificial pancreas solution and is not a product
 
 ## Hardware and software requirements
 - **Phone:** Medtronic driver should work with any phone supporting BLE
-- **RileyLink/Gnarl:** For communication with Pump you need device that converts BT commands from Phone into RF commands that Pump understands. Device that does is called RileyLink (you can get it [here](https://getrileylink.org/)). You need stable version of device, which means for older models firmware 0.9 (older versions might not work correctly) or for newer models 2.2 (there are options to upgrade available or RL site). If you are adventurous you can also try Gnarl ([here](https://github.com/ecc1/gnarl)), which is sort-of RileyLink-clone.  
+- **RileyLink/Gnarl:** For communication with Pump you need device that converts BT commands from Phone into RF commands that Pump understands. Device that does is called RileyLink (you can get it here [getrileylink.org](https://getrileylink.org/)). You need stable version of device, which is for older models firmware 0.9 (older versions might not work correctly) or for newer models 2.2 (there are options to upgrade available on RL site). If you are feeling adventurous you can also try Gnarl ([here](https://github.com/ecc1/gnarl)), which is sort-of RileyLink-clone.  
 - **Pump:** Driver works only with following models and firmware versions:
     - 512/712
     - 515/715
@@ -30,9 +30,29 @@ This software is part of a DIY artificial pancreas solution and is not a product
 - Disable Auto-rotate on your phone (on some devices Auto-rotate restarts BT sessions, which is not something we would want).
 - You can configure pump in AndroidAPS two ways: 
 1. Use of Wizard (on new install)
-2. In Config tab
+2. Directly In Config tab (Medtronic)
 
-If you do new install you will be thrown into wizard. Sometimes if you have problem with BT connection you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can with option 2.
+If you do new install you will be thrown into wizard. Sometimes if your BT connection is not working fully, you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can go with option 2.
+
+You need to set following items:
+- Pump Serial Number: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers
+- **Pump Type**: Which pump type you have. 
+- Pump Frequency: According to pump frequency there were two versions of Medtronic pump made:
+    - for US & Canada, frequency used is 916 Mhz
+    - for Worldwide, frequency used is 868 Mhz
+- **Max Bolus on Pump** (in an hour): This needs to be set to same as on the pump. It limits how much insulin you can Bolus. If you go over this, Bolus won't be set and error will be returned. Max that can be used is 25, please set correct value for yourself here so that you don't overdose.
+- **Max Basal on Pump** (in an hour): This needs to be set to same as on the pump. It limits how much basal you can get in an hour. So for example, if you want to have max TBR set to 500% and highest of your Basal patterns is 1.5 U, then you would need to set Max Basal to at least 7.5.
+- Delay before Bolus is started (s): This is delay before bolus is sent to pump, so that you change your mind and cancel it. Canceling bolus when bolus is running is not supported by Pump (if you want to stop bolus when running, you have to suspend pump and then resume).
+
+Medtronic Encoding:
+Hardware 4b6b Encoding
+Software
+
+RileyLink Configuration:
+
+ 
+
+
 
 
 
