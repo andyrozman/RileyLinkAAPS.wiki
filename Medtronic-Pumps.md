@@ -30,54 +30,37 @@ This software is part of a DIY artificial pancreas solution and is not a product
 - Disable Auto-rotate on your phone (on some devices Auto-rotate restarts BT sessions, which is not something we would want).
 - You can configure pump in AndroidAPS two ways: 
 1. Use of Wizard (on new install)
-2. Directly In Config tab (Medtronic)
+2. Directly In Config tab (Cog icon on Medtronic driver)
 
-If you do new install you will be thrown into wizard. Sometimes if your BT connection is not working fully, you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can go with option 2.
+If you do new install you will be thrown directly into wizard. Sometimes if your BT connection is not working fully (unable to connect to pump), you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can go with option 2, which will bypass pump detection.
 
 You need to set following items:
-- Pump Serial Number: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers
+- **Pump Serial Number**: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers.
 - **Pump Type**: Which pump type you have. 
-- Pump Frequency: According to pump frequency there were two versions of Medtronic pump made:
+- **Pump Frequency**: According to pump frequency there were two versions of Medtronic pump made:
     - for US & Canada, frequency used is 916 Mhz
     - for Worldwide, frequency used is 868 Mhz
-- **Max Bolus on Pump** (in an hour): This needs to be set to same as on the pump. It limits how much insulin you can Bolus. If you go over this, Bolus won't be set and error will be returned. Max that can be used is 25, please set correct value for yourself here so that you don't overdose.
-- **Max Basal on Pump** (in an hour): This needs to be set to same as on the pump. It limits how much basal you can get in an hour. So for example, if you want to have max TBR set to 500% and highest of your Basal patterns is 1.5 U, then you would need to set Max Basal to at least 7.5.
-- Delay before Bolus is started (s): This is delay before bolus is sent to pump, so that you change your mind and cancel it. Canceling bolus when bolus is running is not supported by Pump (if you want to stop bolus when running, you have to suspend pump and then resume).
-
-Medtronic Encoding:
-Hardware 4b6b Encoding
-Software
-
-RileyLink Configuration:
-
- 
-
-
-
-
-
-
-
-
-
-
-Set Max Bolus from your Pump to Medtronic configuration (max is 25).
-
-
-
-
-
-
-Do not pair RileyLink with your Phone. If you paired your RL, then AAPS won't be able to find it in configuration.
-It might happen that Wizard won't work for you. If this is the case select Virtual Pump and finish the wizard, and when you are out of wizard, go to Config Builder, select Medtronic and configure
-Serial number is located on back side of your pump (SN). You need to add only numbers from that SN (6 digits).
-When pump shows Low Battery, all the communication will stop.
-
+- **Max Bolus on Pump (U)** (in an hour): This needs to be set to same as on the pump. It limits how much insulin you can Bolus. If you go over this, Bolus won't be set and error will be returned. Max that can be used is 25, please set correct value for yourself here so that you don't overdose.
+- **Max Basal on Pump (U/h)**: This needs to be set to same as on the pump. It limits how much basal you can get in an hour. So for example, if you want to have max TBR set to 500% and highest of your Basal patterns is 1.5 U, then you would need to set Max Basal to at least 7.5. If this setting is wrong (for example, if one of your basal pattern would go over this value, pump would return error).
+- **Delay before Bolus is started (s)**: This is delay before bolus is sent to pump, so that if you change your mind you can cancel it. Canceling bolus when bolus is running is not supported by Pump (if you want to stop bolus when running, you have to suspend pump and then resume).
+- **Medtronic Encoding**: This is setting which determines, if 4b6b encoding that Medtronic devices do will be done in AndroidAPS or on RileyLink. If you have 2.x firmware, default value will be to use Hardware encoding, if you have 0.x firmware this setting will be ignored.
+- **Battery Type (Power View)**: If you want to see battery power in your pump, you need to select type of battery you use (currently supported Lithium or Alkaline), this will in turn change display to display calculated percent and Volts.
+- **RileyLink Configuration**: This will find your RileyLink/GNARL device.
 
 
 ## Important notes
 
+### RileyLink/GNARL
+When you restart RileyLink or GNARL, you need to either do new TuneUp (action "Wake and Tune Up") or resend communication parameters (action "Reset RileyLink Config"), or else communication will fail.
 
-## CGMS
-At this moment Medtronic CGMS is NOT supported (support for it is planned soon)
+### CGMS
+Medtronic CGMS is currently NOT supported.
 
+
+## FAQ
+
+### Can I see the power of RileyLink/GNARL?
+No. At the moment none of this devices support this and it probably won't even in the future.
+
+### Is GNARL full replacement for RileyLink?
+Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic communication is supported (at time of the writing (June/2019) GNARL can't be used for Omnipod communication).
