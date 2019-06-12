@@ -57,13 +57,13 @@ Medtronic CGMS is currently NOT supported.
 
 ## FAQ
 
-###Can I see the power of RileyLink/GNARL?
+### Can I see the power of RileyLink/GNARL?
 No. At the moment none of this devices support this and it probably won't even in the future.
 
-###Is GNARL full replacement for RileyLink?
+### Is GNARL full replacement for RileyLink?
 Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic communication is supported (at time of the writing (June/2019) GNARL can't be used for Omnipod communication). Downside of GNARL is that you have to build it yourself, and you have to have compatible version of hardware.
 
-###Where can I get RileyLink or GNARL?
+### Where can I get RileyLink or GNARL?
 Like mentioned before you can get devices here:
 - RileyLink - You can get device here - [getrileylink.org](https://getrileylink.org/))
 - GNARL - You can get info here, but device needs to be ordered elsewhere ([github.com/ecc1/gnarl](https://github.com/ecc1/gnarl))
