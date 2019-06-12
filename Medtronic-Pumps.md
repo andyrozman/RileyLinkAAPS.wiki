@@ -1,7 +1,5 @@
 # Medtronic Pumps
 
-# WORK IN PROGRESS NOT COMPLETE YET
-
 This software is part of a DIY artificial pancreas solution and is not a product, but requires YOU to read, learn and understand the system including how to use it. It is not something that does all your diabetes management for you but allows you to improve your diabetes and your quality of life, if you’re willing to put in the time required. Don’t rush into it, but allow yourself time to learn. You alone are responsible for what you do with it.
 
 ***
@@ -59,8 +57,13 @@ Medtronic CGMS is currently NOT supported.
 
 ## FAQ
 
-### Can I see the power of RileyLink/GNARL?
+###1.  Can I see the power of RileyLink/GNARL?
 No. At the moment none of this devices support this and it probably won't even in the future.
 
-### Is GNARL full replacement for RileyLink?
-Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic communication is supported (at time of the writing (June/2019) GNARL can't be used for Omnipod communication).
+###2.  Is GNARL full replacement for RileyLink?
+Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic communication is supported (at time of the writing (June/2019) GNARL can't be used for Omnipod communication). Downside of GNARL is that you have to build it yourself, and you have to have compatible version of hardware.
+
+###3.  Where can I get RileyLink or GNARL?
+Like mentioned before you can get devices here:
+- RileyLink - You can get device here - [getrileylink.org](https://getrileylink.org/))
+- GNARL - You can get info here, but device needs to be ordered elsewhere ([github.com/ecc1/gnarl](https://github.com/ecc1/gnarl))
