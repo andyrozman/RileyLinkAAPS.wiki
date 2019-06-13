@@ -16,11 +16,11 @@ This software is part of a DIY artificial pancreas solution and is not a product
     - 554/754 Canada release (firmware 2.7A or lower)
 
 ## Configuration of the pump
-- Enable remote mode on Pump (Utilities -> Remote Options, Select Yes, and on next screen do Add ID and add dummy id (111111 or something). You need to at least one ID on that Remote IDs list. This options might look differently on different model of pump. This step is important, because when set, Pump will listen more often for remote communication
-- Set Max Basal on your Pump to your "max basal entry in your STD profile" * 4 (if you want to have 400% TBR as max). This number must be under 35 (as you can see in pump).
-- Set Max Bolus on your Pump (max is 25)
-- Set profile to STD. This will be the only profile we will use.
-- Set TBR type to Absolute (not Percent)
+- **Enable remote mode on Pump** (Utilities -> Remote Options, Select Yes, and on next screen do Add ID and add dummy id (111111 or something). You need to at least one ID on that Remote IDs list. This options might look differently on different model of pump. This step is important, because when set, Pump will listen more often for remote communication
+- **Set Max Basal** on your Pump to your "max basal entry in your STD profile" * 4 (if you want to have 400% TBR as max). This number must be under 35 (as you can see in pump).
+- **Set Max Bolus** on your Pump (max is 25)
+- **Set profile to STD**. This will be the only profile we will use. You can also disable 
+- **Set TBR type** to Absolute (not Percent)
  
 
 ## Configuration of Phone/AndroidAPS
@@ -35,7 +35,7 @@ If you do new install you will be thrown directly into wizard. Sometimes if your
 You need to set following items:
 - **Pump Serial Number**: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers.
 - **Pump Type**: Which pump type you have. 
-- **Pump Frequency**: According to pump frequency there were two versions of Medtronic pump made:
+- **Pump Frequency**: According to pump frequency there were two versions of Medtronic pump made (if you are not sure what frequency your pump uses, look at FAQ):
     - for US & Canada, frequency used is 916 Mhz
     - for Worldwide, frequency used is 868 Mhz
 - **Max Bolus on Pump (U)** (in an hour): This needs to be set to same as on the pump. It limits how much insulin you can Bolus. If you go over this, Bolus won't be set and error will be returned. Max that can be used is 25, please set correct value for yourself here so that you don't overdose.
@@ -67,3 +67,9 @@ Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic
 Like mentioned before you can get devices here:
 - RileyLink - You can get device here - [getrileylink.org](https://getrileylink.org/))
 - GNARL - You can get info here, but device needs to be ordered elsewhere ([github.com/ecc1/gnarl](https://github.com/ecc1/gnarl))
+
+### How to determine what Frequency my pump uses
+If you turn your pump arround in first line on right side you will see special 3 letter code. First two letters determine frequency type and last one determines color. Here are possible values for Frequency:
+- NA - North America (in frequency selection you need to select "US & Canada (916 MHz)")
+- CA - Canada (in frequency selection you need to select "US & Canada (916 MHz)")
+- WW - Worldwide (in frequency selection you need to select "Worldwide (868 Mhz)")
