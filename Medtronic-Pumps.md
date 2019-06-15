@@ -53,6 +53,9 @@ When Medtronic driver is selected, 3 possible actions can be added to Actions Ta
 
 ## Important notes
 
+### Logging
+Since Medtronic driver is very new, you need to enable logging, so that we can debug and fix problems, if they should arise. Click on icon on upper left corner, select Maintainance and Log Settings. Options Pump, PumpComm, PumpBTComm need to be checked.
+
 ### RileyLink/GNARL
 When you restart RileyLink or GNARL, you need to either do new TuneUp (action "Wake and Tune Up") or resend communication parameters (action "Reset RileyLink Config"), or else communication will fail.
 
