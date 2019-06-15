@@ -45,6 +45,11 @@ You need to set following items:
 - **Battery Type (Power View)**: If you want to see battery power in your pump, you need to select type of battery you use (currently supported Lithium or Alkaline), this will in turn change display to display calculated percent and Volts.
 - **RileyLink Configuration**: This will find your RileyLink/GNARL device.
 
+## Actions
+When Medtronic driver is selected, 3 possible actions can be added to Actions Tab:
+- **Wake and Tune Up** - If you see that your AndroidAPS hasn't contacted your pump in a while (it should contact it every 5 minutes), you can force Tune Up. This will try to contact your pump, by searching all sub frequencies on which Pump can be contacted. If it finds one it will set it as your default frequency. 
+- **Reset RileyLink Config** - If you reset your RileyLink/GNARL, you need to use this action, so that device can be reconfigured (frequency set, frequency type set, encoding configured).
+- **Clear Bolus Block** - When you start Bolus, we set Bolus Block, which prevents any commands to be issued to pump. If you Suspend your pump and resume (to cancel Bolus), you can then remove that block. Option is only there when Bolus is running...  
 
 ## Important notes
 
