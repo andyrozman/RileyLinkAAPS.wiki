@@ -114,11 +114,26 @@ What changes are here:
 - lot of Crashalytic error fixed
 - merged to latest 2.3-dev (3.5.2019)
 
+[0.10](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.10)
+- Clean up code
+- Prepare documentation
+- Basal Profile comparison by correct rounding
+- Implementation of Superbolus
+- Implementation of Disconnect Pump
+- Prevent RileyLink Stats implementation to crash if initalization is not finished
+- Reset RL Configuration
+- Pump Config Tweaks
+- FIx calibration of RL
+- Calculate battery status (by selecting correct Battery type)
+- USe RileyLink internal encoding (4b6b Hardware encoiding)
+- Bolus Wizard entry is considered
+- and many other changes
+
 ## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1)
-- (0.10) process Pump Stop and Resume events
-- (0.10) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
-- (0.10) Hardware Encoding (in RileyLink) instead of Software one (in AAPS)
-- (0.11) Reset RL configuration command
+- (0.11) process Pump Stop and Resume events
+- (0.11) process TBRs
+- (1.1) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
+
 
 Most of big stuff is done, what is left are just small things... so please start testing and if you find a problem, please open ticket on RileyLinkAAPS (please check if someone has opened the same bug)... If you notice that AAPS is taking longer to respond (when communicating with pump), please let me know (I might need to change communication again, if pump communication is stoping normal functioning of AAPS).
  
