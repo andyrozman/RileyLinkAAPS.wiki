@@ -80,7 +80,8 @@ No. At the moment none of this devices support this and it probably won't even i
 
 ### Is GNARL full replacement for RileyLink?
 Yes. Author of GNARL added all functions used by Medtronic driver. All Medtronic communication is supported (at time of the writing (June/2019). GNARL can't be used for Omnipod communication). Downside of GNARL is that you have to build it yourself, and you have to have compatible version of hardware.
-Note from author: Please note that the GNARL software is still experimental and lightly tested, and should not be considered as safe to use as a RileyLink.
+
+**Note from author:** Please note that the GNARL software is still experimental and lightly tested, and should not be considered as safe to use as a RileyLink.
 
 ### Where can I get RileyLink or GNARL?
 Like mentioned before you can get devices here:
