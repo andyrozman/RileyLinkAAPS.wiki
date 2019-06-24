@@ -63,6 +63,16 @@ When you restart RileyLink or GNARL, you need to either do new TuneUp (action "W
 Medtronic CGMS is currently NOT supported.
 
 
+## Timezone changes and DST or Traveling with Medtronic Pump and AndroidAPS
+
+Important thing to remember is that you should never disable loop when you are traveling (unless your CGMS can't do offline mode). AAPS will automatically detect Timezone changes and will send command to Pump to change time, when time on Phone is changed. 
+
+Now if you travel to East and your TZ changes with adding hours (ex. from GMT+0 to GMT+2), pump history won't have problem and you don't have to worry... but if you travel to West and your TZ changes by removing hours (GMT+2 to GMT-0), then sychronization might be little iffy. In clear text, that means that for next x hours you will have to be careful, because your IOB, might be little weird. 
+
+We are aware of this problem, and we are already looking into possible solution (see https://github.com/andyrozman/RileyLinkAAPS/issues/145), but for now, have that info in mind when traveling.
+
+
+
 ## FAQ
 
 ### Can I see the power of RileyLink/GNARL?
