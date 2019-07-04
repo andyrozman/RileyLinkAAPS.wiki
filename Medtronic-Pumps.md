@@ -32,7 +32,7 @@ This software is part of a DIY artificial pancreas solution and is not a product
 
 If you do new install you will be thrown directly into wizard. Sometimes if your BT connection is not working fully (unable to connect to pump), you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can go with option 2, which will bypass pump detection.
 
-You need to set following items:
+You need to set following items: (see middle picture bellow)
 - **Pump Serial Number**: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers.
 - **Pump Type**: Which pump type you have. 
 - **Pump Frequency**: According to pump frequency there were two versions of Medtronic pump made (if you are not sure what frequency your pump uses, look at FAQ):
@@ -44,6 +44,31 @@ You need to set following items:
 - **Medtronic Encoding**: This is setting which determines, if 4b6b encoding that Medtronic devices do will be done in AndroidAPS or on RileyLink. If you have 2.x firmware, default value will be to use Hardware encoding, if you have 0.x firmware this setting will be ignored.
 - **Battery Type (Power View)**: If you want to see battery power in your pump, you need to select type of battery you use (currently supported Lithium or Alkaline), this will in turn change display to display calculated percent and Volts.
 - **RileyLink Configuration**: This will find your RileyLink/GNARL device.
+
+## MEDTRONIC (MDT) Tab
+On pump tab you can see several lines that are showing pumps (and connections) current status.
+- **RileyLink Status**: It shows status of RileyLink connection. Phone should be connected to RileyLink all the time
+- **Pump Status**: Status of pump connection, this can have several values, but mostly we will see Sleep icon (when pump connection is not active), when command is beeing executed, we might see "Waking Up", which is AAPS trying to make connection to your pump or description of any command that might be running on pump (ex.: Get Time, Set TBR, etc.)
+- **Battery**: Shows battery status depening on your conguration. This can be simple Icon showing if battery is empty or full (red if battery is getting critical, under 20%), or percent and voltage
+- **Last connection**: Time when last connection to pump was successful
+- **Last Bolus**: When last bolus was given
+- **Base Basal Rate**: When last bolus was given or empty
+- **Temp basal**: Temp basal that is running or empty
+- **Reservoir**: How much insulin is in reservoir (updated at least every hour)
+- **Errors**: Error string if there is problem (mostly shows if there is error in configuration)
+On lower end we have 3 buttons:
+- Refresh is for refreshing state. This should be used only after connection was not present for long time, as this action will reset data about pump (retrieve history, get/set time, get profile, get battery status, etc)
+- Pump History: Shows pump history (see bellow)
+- RL Stats: Show RL Stats (see bellow)
+
+## Pump History
+Pump history is retrieved every 5 minutes and stored localy. We keep history only for last 24 hours, so older entries are removed when new are added. This is simple way to see the history.
+
+
+## RL Status (RileyLink Status)
+Dialog has two tabs:
+- Settings: Shows settings about RileyLink: Configured Address, Connected Device, Connection Status, Connection Error and RileyLink Firmware versions. Device Type is always Medtronic Pump, Model would be your model, Serial number is configured serial number, Pump Frequency shows which frequency you use, Last Frequency is last frequency used.
+- History: Shows communication history, items with RileyLink shows state changes for RileyLink and Medtronic shows which commands were sent to pump.
 
 ## Actions
 When Medtronic driver is selected, 3 possible actions can be added to Actions Tab:
