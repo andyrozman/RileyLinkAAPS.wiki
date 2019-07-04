@@ -46,6 +46,10 @@ You need to set following items: (see middle picture bellow)
 - **RileyLink Configuration**: This will find your RileyLink/GNARL device.
 
 ## MEDTRONIC (MDT) Tab
+![MDT Tab](https://user-images.githubusercontent.com/5500133/60680557-abb23c80-9e83-11e9-996c-aa79bc80a58d.png)
+![MDT Settings](https://user-images.githubusercontent.com/5500133/60680591-c5538400-9e83-11e9-8ac4-881bf5ad3dd0.png)
+![MDT Pump History](https://user-images.githubusercontent.com/5500133/60680617-e1efbc00-9e83-11e9-845a-cf796950d1c7.png)
+
 On pump tab you can see several lines that are showing pumps (and connections) current status.
 - **RileyLink Status**: It shows status of RileyLink connection. Phone should be connected to RileyLink all the time
 - **Pump Status**: Status of pump connection, this can have several values, but mostly we will see Sleep icon (when pump connection is not active), when command is beeing executed, we might see "Waking Up", which is AAPS trying to make connection to your pump or description of any command that might be running on pump (ex.: Get Time, Set TBR, etc.)
