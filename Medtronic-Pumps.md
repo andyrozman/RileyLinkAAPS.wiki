@@ -32,7 +32,9 @@ This software is part of a DIY artificial pancreas solution and is not a product
 
 If you do new install you will be thrown directly into wizard. Sometimes if your BT connection is not working fully (unable to connect to pump), you might not be able to complete configuration. In such case select Virtual pump and after wizard is finished, you can go with option 2, which will bypass pump detection.
 
-You need to set following items: (see middle picture bellow)
+![MDT Settings](https://user-images.githubusercontent.com/5500133/60680591-c5538400-9e83-11e9-8ac4-881bf5ad3dd0.png)
+
+You need to set following items: (see picture above)
 - **Pump Serial Number**: You can find that on back side, entry SN. You need to get only number, your serial is 6 numbers.
 - **Pump Type**: Which pump type you have. 
 - **Pump Frequency**: According to pump frequency there were two versions of Medtronic pump made (if you are not sure what frequency your pump uses, look at FAQ):
@@ -47,8 +49,6 @@ You need to set following items: (see middle picture bellow)
 
 ## MEDTRONIC (MDT) Tab
 ![MDT Tab](https://user-images.githubusercontent.com/5500133/60680557-abb23c80-9e83-11e9-996c-aa79bc80a58d.png)
-![MDT Settings](https://user-images.githubusercontent.com/5500133/60680591-c5538400-9e83-11e9-8ac4-881bf5ad3dd0.png)
-![MDT Pump History](https://user-images.githubusercontent.com/5500133/60680617-e1efbc00-9e83-11e9-845a-cf796950d1c7.png)
 
 On pump tab you can see several lines that are showing pumps (and connections) current status.
 - **RileyLink Status**: It shows status of RileyLink connection. Phone should be connected to RileyLink all the time
@@ -66,10 +66,15 @@ On lower end we have 3 buttons:
 - RL Stats: Show RL Stats (see bellow)
 
 ## Pump History
-Pump history is retrieved every 5 minutes and stored localy. We keep history only for last 24 hours, so older entries are removed when new are added. This is simple way to see the history.
+![Pump History Dialog](https://user-images.githubusercontent.com/5500133/60680617-e1efbc00-9e83-11e9-845a-cf796950d1c7.png)
+Pump history is retrieved every 5 minutes and stored localy. We keep history only for last 24 hours, so older entries are removed when new are added. This is simple way to see the pump history (some entries from pump might not be displayed, because they are not relevant - for example configuration of functions that are not used by AndroidAPS)
 
 
 ## RL Status (RileyLink Status)
+![RileyLink Status - Settings](https://user-images.githubusercontent.com/5500133/60680746-72c69780-9e84-11e9-876d-4c781e9ca625.png)
+![RileyLink Status - History](https://user-images.githubusercontent.com/5500133/60680769-9558b080-9e84-11e9-9c43-585f3ae21caa.png)
+
+
 Dialog has two tabs:
 - Settings: Shows settings about RileyLink: Configured Address, Connected Device, Connection Status, Connection Error and RileyLink Firmware versions. Device Type is always Medtronic Pump, Model would be your model, Serial number is configured serial number, Pump Frequency shows which frequency you use, Last Frequency is last frequency used.
 - History: Shows communication history, items with RileyLink shows state changes for RileyLink and Medtronic shows which commands were sent to pump.
@@ -91,6 +96,8 @@ When you restart RileyLink or GNARL, you need to either do new TuneUp (action "W
 ### CGMS
 Medtronic CGMS is currently NOT supported.
 
+### Manual use of Pump
+You should avoid manually doing treatments things on your pump. All commands (Bolus, TBR) should go through AndroidAPS, but if it happens that you will do manual commands, do NOT run commands with frequency less than 3 minutes (so if you do 2 boluses (for whatever reason), second should be started at least 3 minutes after first one.
 
 ## Timezone changes and DST (Daylight Saving Time) or Traveling with Medtronic Pump and AndroidAPS
 
@@ -117,8 +124,16 @@ Like mentioned before you can get devices here:
 - RileyLink - You can get device here - [getrileylink.org](https://getrileylink.org/))
 - GNARL - You can get info here, but device needs to be ordered elsewhere ([github.com/ecc1/gnarl](https://github.com/ecc1/gnarl))
 
+### What to do if I loose connection to RileyLink and/or Pump
+1. Run "Wake Up and Tune" action, this will try to find right frequency to communicate with pump
+2. Disable Bluetooth, wait 10s and enable it again. This will force reconnecting to RileyLink
+3. Reset RileyLink, after you do that do not forget to run "Reset RileyLink Config" action
+4. Try 3 and 2 together
+5. Reset RileyLink and reset phone
+
 ### How to determine what Frequency my pump uses
-If you turn your pump arround in first line on right side you will see special 3 letter code. First two letters determine frequency type and last one determines color. Here are possible values for Frequency:
+![Pump Model](https://user-images.githubusercontent.com/5500133/60681104-d43b3600-9e85-11e9-9bc0-8364ebbb7cd0.jpg)
+If you turn your pump around in first line on right side you will see special 3 letter code. First two letters determine frequency type and last one determines color. Here are possible values for Frequency:
 - NA - North America (in frequency selection you need to select "US & Canada (916 MHz)")
 - CA - Canada (in frequency selection you need to select "US & Canada (916 MHz)")
 - WW - Worldwide (in frequency selection you need to select "Worldwide (868 Mhz)")
