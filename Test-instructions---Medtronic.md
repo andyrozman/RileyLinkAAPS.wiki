@@ -129,9 +129,26 @@ What changes are here:
 - Bolus Wizard entry is considered
 - and many other changes
 
-## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1)
-- (0.11) process Pump Stop and Resume events
-- (0.11) process TBRs
+[0.11](https://github.com/andyrozman/AndroidAPS/tree/MDT_0.11)
+- Determine "Stop delivery" from history (#109)
+- Track TZ and Time changes in pump driver (#140)
+- Calculate Battery status - reopened (#126)
+- Set/Check pump time (#139)
+- When TBRs are processed is done in wrong order (#122)
+- Change Bolus synchronization to work with SetTime functionality (#141)
+- Change TBR synchronization to work with SetTime functionality (#142)
+- Change "Suspend delivery" synchronization to work with SetTime functionality (#143)
+- If Basal profile reading fails first time its never retries (#149)
+- Battery not updated every hours (#146)
+- Pump history should have working filter (#148)
+- Prevent time updates if difference is more than 24 hours (#147)
+- BolusWizard 512 problems (#150)
+- Bolus records are changes if next Bolus is too soon (#151)
+- Bolus Records are sometimes duplicated (#154)
+- Cleanup code
+
+
+## What still needs to be done: (Detailed list can be found [here](https://github.com/andyrozman/RileyLinkAAPS/projects/1))
 - (1.1) Medtronic tab, for executing commands with response (similar to Loop) (0% DONE)
 
 
